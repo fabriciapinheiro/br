@@ -513,18 +513,18 @@
   "id": "focos_am",
   "grupo": "amb",
   "indicador": "Focos de queimada na Amazônia",
-  "valor": 37035,
+  "valor": 66410,
   "unidade": "focos",
   "fmt": "num0",
-  "referencia": "1º/jan a 12/out/2026 · Brasil: 82.999",
-  "fonte": "INPE (BDQueimadas), via Poder360",
+  "referencia": "1º/jan a 25/nov/2026 · novembro: 17.923 (+42% sobre a média)",
+  "fonte": "INPE (BDQueimadas), via 18 Horas e Gazeta do Povo (dados até 25/nov)",
   "tom": "Atenção",
   "grafico": "barra",
   "o_que_e": "Pontos de fogo detectados por satélite. Não medem área queimada, mas mostram onde e quando há fogo.",
   "como_ler": "Quanto menor, melhor. Variam muito com a seca: anos de El Niño forte, como 2024, têm recordes.",
-  "leitura": "2026 está bem abaixo de 2024, ano de seca extrema, mas o Amazonas teve alta de 116% sobre 2025 e Manaus registrou ar 'péssimo' em outubro. Pará, Mato Grosso e Bahia lideram no país.",
+  "leitura": "2026 está bem abaixo de 2024, ano de seca extrema, e cerca de 27% abaixo do mesmo período de 2025. Mas o fogo voltou a subir no fim do ano: até 25/nov, novembro somava 17.923 focos no bioma, 42% acima da média histórica do mês (12.656) e 87% acima de todo o novembro de 2025. Pará e Amapá estão bem acima da média; em outubro, o Amazonas teve alta forte e Manaus registrou ar 'péssimo'.",
   "impacto": "Fumaça causa doenças respiratórias, fecha aeroportos e escolas e degrada a floresta, que fica mais fácil de ser desmatada depois. Na Amazônia, o fogo é quase sempre causado por gente.",
-  "nota_hist": "Focos no bioma Amazônia por ano · 2026: até 12/out · 2025 sem total anual na fonte consultada"
+  "nota_hist": "Focos no bioma Amazônia por ano · 2026: até 25/nov · 2025 sem total anual na fonte consultada"
  },
  {
   "id": "p_agro",
