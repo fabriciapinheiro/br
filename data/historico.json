@@ -216,7 +216,7 @@
  {
   "id": "ipca",
   "ano": 2026,
-  "valor": 5.15,
+  "valor": 5.17,
   "tipo": "projeção",
   "meta": 3.0
  },
@@ -613,7 +613,7 @@
  {
   "id": "dolar",
   "ano": 2026,
-  "valor": 5.52,
+  "valor": 5.57,
   "tipo": "parcial"
  },
  {
@@ -715,7 +715,7 @@
  {
   "id": "ibov",
   "ano": 2026,
-  "valor": 176573,
+  "valor": 178348,
   "tipo": "parcial"
  },
  {
