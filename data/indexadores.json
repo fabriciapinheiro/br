@@ -1,22 +1,22 @@
 [
  {
   "item": "Selic (pós-fixado)",
-  "pct": 51.6,
+  "pct": 51.89,
   "desc": "Custo muda com os juros do BC. O plano do Tesouro para 2026 aceita de 49% a 53%."
  },
  {
   "item": "Inflação (IPCA)",
-  "pct": 23.59,
+  "pct": 23.5,
   "desc": "Rende inflação mais uma taxa fixa."
  },
  {
   "item": "Prefixado",
-  "pct": 21.14,
+  "pct": 20.82,
   "desc": "Taxa definida na compra; dá previsibilidade ao Tesouro."
  },
  {
   "item": "Câmbio e outros",
-  "pct": 3.67,
-  "desc": "Inclui a dívida externa, em dólar e euro (3,68% do total)."
+  "pct": 3.8,
+  "desc": "Inclui a dívida externa, em dólar e euro (3,80% do total)."
  }
 ]

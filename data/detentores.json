@@ -1,43 +1,43 @@
 [
  {
   "item": "Instituições financeiras",
-  "pct": 31.33,
-  "estoque": 2831.3,
+  "pct": 30.96,
+  "estoque": 2829.0,
   "desc": "Bancos e corretoras. Usam títulos como reserva e lastro de operações."
  },
  {
   "item": "Previdência",
-  "pct": 22.41,
-  "estoque": 2025.2,
+  "pct": 22.84,
+  "estoque": 2087.0,
   "desc": "Fundos de pensão e previdência privada. Investem no longo prazo, muitas vezes em títulos ligados à inflação."
  },
  {
   "item": "Fundos de investimento",
-  "pct": 22.93,
-  "estoque": 2072.2,
+  "pct": 22.32,
+  "estoque": 2039.0,
   "desc": "Fundos de renda fixa e multimercado. É por aqui que a maior parte das pessoas comuns financia a dívida, sem saber."
  },
  {
   "item": "Estrangeiros",
-  "pct": 9.58,
-  "estoque": 865.7,
+  "pct": 9.99,
+  "estoque": 913.4,
   "desc": "Investidores de fora do país com títulos em reais."
  },
  {
   "item": "Seguradoras",
-  "pct": 3.26,
-  "estoque": 294.6,
+  "pct": 3.34,
+  "estoque": 305.2,
   "desc": "Guardam títulos para pagar sinistros."
  },
  {
   "item": "Tesouro Direto",
-  "pct": 3.1,
-  "estoque": 280.1,
+  "pct": 3.12,
+  "estoque": 285.1,
   "desc": "Pessoas físicas comprando direto. São 3,8 milhões de investidores ativos."
  },
  {
   "item": "Governo e outros",
-  "pct": 7.4,
+  "pct": 7.43,
   "estoque": null,
   "desc": "Fundos públicos e demais detentores, não detalhados no relatório."
  }

@@ -511,7 +511,7 @@
  {
   "id": "dbgg",
   "ano": 2026,
-  "valor": 82.9,
+  "valor": 83.7,
   "tipo": "parcial"
  },
  {
@@ -613,7 +613,7 @@
  {
   "id": "dolar",
   "ano": 2026,
-  "valor": 5.57,
+  "valor": 5.59,
   "tipo": "parcial"
  },
  {
@@ -715,7 +715,7 @@
  {
   "id": "ibov",
   "ano": 2026,
-  "valor": 178348,
+  "valor": 174631,
   "tipo": "parcial"
  },
  {
@@ -1019,7 +1019,7 @@
  {
   "id": "p_caged",
   "ano": 2026,
-  "valor": 2777,
+  "valor": 3177,
   "tipo": "parcial"
  },
  {
@@ -1733,7 +1733,7 @@
  {
   "id": "focos_am",
   "ano": 2026,
-  "valor": 68218,
+  "valor": 70125,
   "tipo": "parcial"
  },
  {
