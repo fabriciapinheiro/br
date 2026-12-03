@@ -313,7 +313,7 @@
  {
   "id": "pib",
   "ano": 2025,
-  "valor": 2.3,
+  "valor": 2.5,
   "tipo": "anual"
  },
  {
@@ -715,7 +715,7 @@
  {
   "id": "ibov",
   "ano": 2026,
-  "valor": 174631,
+  "valor": 172625,
   "tipo": "parcial"
  },
  {
