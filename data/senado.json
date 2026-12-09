@@ -1,5 +1,13 @@
 [
  {
+  "id": "pecajuste2",
+  "materia": "PEC da segunda etapa do ajuste fiscal",
+  "tipo": "PEC",
+  "situacao": "Em tramitação",
+  "data": "2026-12-08",
+  "resumo": "Protocolada no Senado em 8/dez, um dia depois de o governo apresentar a segunda etapa do ajuste (cerca de R$ 100 bilhões em 2027: R$ 78,4 bi de corte de gastos pela PEC e R$ 22 bi de aumento de tributos por projeto de lei). Quando a dívida bruta cresce em proporção do PIB, limita o aumento real das despesas a 1,8% ao ano e corta 30% de emendas parlamentares, fundos partidário e eleitoral e custeio, além de 20% dos benefícios tributários. Relator no Senado: Camilo Santana (PT-CE). Por acordo com Davi Alcolumbre, vai direto ao Plenário, sem passar pela CCJ, com votação prevista para 9/dez; precisa de 49 votos em dois turnos. Na Câmara, o relator previsto é Mauro Benevides Filho (União-CE), e em 8/dez os deputados aprovaram a urgência do projeto de lei do pacote. O governo quer concluir antes da votação do Orçamento de 2027, em 17/dez. Fontes: Metrópoles, CNN Brasil e TV Sim (com base na Agência Senado)."
+ },
+ {
   "id": "ajustefiscal",
   "materia": "PLP 299/2026 (Lei Complementar 239/2026) — pacote de ajuste fiscal do governo",
   "tipo": "PLP",
