@@ -613,7 +613,7 @@
  {
   "id": "dolar",
   "ano": 2026,
-  "valor": 5.72,
+  "valor": 5.68,
   "tipo": "parcial"
  },
  {
@@ -715,7 +715,7 @@
  {
   "id": "ibov",
   "ano": 2026,
-  "valor": 167726,
+  "valor": 167989,
   "tipo": "parcial"
  },
  {
@@ -1823,7 +1823,7 @@
  {
   "id": "cesta_sp",
   "ano": 2026,
-  "valor": 951.37,
+  "valor": 1018.49,
   "tipo": "parcial"
  },
  {
@@ -1925,7 +1925,7 @@
  {
   "id": "cesta_pct",
   "ano": 2026,
-  "valor": 63.45,
+  "valor": 67.93,
   "tipo": "parcial"
  }
 ]
