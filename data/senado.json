@@ -1,11 +1,19 @@
 [
  {
   "id": "pecajuste2",
-  "materia": "PEC 26/2026 — segunda etapa do ajuste fiscal",
+  "materia": "PEC 26/2026 (Emenda Constitucional 143) — segunda etapa do ajuste fiscal",
   "tipo": "PEC",
-  "situacao": "Aprovada no Senado",
-  "data": "2026-12-10",
-  "resumo": "Protocolada no Senado em 8/dez, um dia depois de o governo apresentar a segunda etapa do ajuste (cerca de R$ 100 bilhões em 2027: R$ 78,4 bi de corte de gastos pela PEC e R$ 22 bi de aumento de tributos por projeto de lei). Aprovada em 10/dez em dois turnos, por 68 a 7 e 66 a 8, com o substitutivo do relator Camilo Santana (PT-CE). Quando a dívida bruta cresce em proporção do PIB, limita o aumento real das despesas dos Poderes a 1,8% ao ano. O texto final reduz o corte de emendas parlamentares de 30% para 10%, mantém o corte de 30% só no Fundo Eleitoral (poupa o Fundo Partidário), corta 30% do custeio (fora saúde e educação) e retira as mudanças na escala 5x2, o uso de parte do Fundeb para merenda e transporte e o fundo que anteciparia receitas do petróleo. Pelas estimativas preliminares, o efeito em 2027 caiu para cerca de R$ 59 bi. Segue para a Câmara, onde precisa de 308 votos em dois turnos. O projeto de lei do pacote (contribuição de big techs e mais tributação de bancos), aprovado na Câmara em 9/dez por 361 a 122, chegou ao Senado. O governo quer concluir antes da votação do Orçamento de 2027, em 17/dez. Fontes: Agência Senado, DGABC e NC News."
+  "situacao": "Promulgada",
+  "data": "2026-12-11",
+  "resumo": "Protocolada no Senado em 8/dez, um dia depois de o governo apresentar a segunda etapa do ajuste (cerca de R$ 100 bilhões em 2027: R$ 78,4 bi de corte de gastos pela PEC e R$ 22 bi de aumento de tributos por projeto de lei). Aprovada no Senado em 10/dez em dois turnos (68 a 7 e 66 a 8), com o substitutivo do relator Camilo Santana (PT-CE), que reduziu o corte de emendas de 30% para 10%. Na Câmara, apensada à PEC 287/2016, foi aprovada em 11/dez por 356 a 116 no 1º turno e 362 a 121 no 2º, com quebra de interstício. Os deputados suprimiram o limite a repasses do FPE, FPM e da complementação da União ao Fundeb (446 a 10), o teto de doações de empresas a campanhas (que a emenda volta a permitir, com regras a definir em lei) e um trecho sobre precatórios. Como as mudanças foram só supressões, o texto não voltou ao Senado e foi promulgado em sessão do Congresso em 11/dez como Emenda Constitucional 143. Quando a dívida bruta cresce em proporção do PIB, o crescimento real das despesas fica limitado a 1,8% ao ano e são acionados cortes de 30% no custeio (fora saúde e educação) e no Fundo Eleitoral, 20% nos benefícios tributários e 10% nas emendas. Cria o Conselho Federal de Governança Fiscal e destina ao menos 8% do Fundeb ao tempo integral a partir de 2027. Economia estimada de cerca de R$ 78 bi por ano a partir de 2027 (Agência Câmara); o relator na Câmara, Mauro Benevides Filho, fala em até R$ 1 trilhão em dez anos. Fontes: Agência Senado, Congresso em Foco e O Povo."
+ },
+ {
+  "id": "pl6155",
+  "materia": "PL 6.155/2026 — tributos do ajuste fiscal (Cide-Digital, CSLL de bancos, LCI/LCA)",
+  "tipo": "PL",
+  "situacao": "Aguarda sanção",
+  "data": "2026-12-11",
+  "resumo": "Aprovado na Câmara em 9/dez (361 a 122) e no Senado em 10/dez (47 a 25), com relatoria de Renan Filho (MDB-AL). O Senado ampliou a redução de até 75% da Cide-Digital para serviços essenciais como entrega de comida e transporte por aplicativo e restringiu a compensação de perdas de crédito dos bancos ao crédito rural, por isso o texto voltou à Câmara, que concluiu a votação na virada de 10 para 11/dez. Cria a Cide-Digital de 5% sobre a receita de grandes plataformas digitais e sobe a CSLL dos bancos de 20% para 25% (ambas a partir de abril de 2027), cobra IR de 5% sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027 e dobra a retenção do Sistema S de 3,5% para 7%. Potencial de arrecadação de cerca de R$ 20 bi em 2027, segundo o relator. Segue para sanção do presidente Lula. Fontes: Agência Senado, CNN Brasil, Congresso em Foco e Reforma Tributária."
  },
  {
   "id": "ajustefiscal",

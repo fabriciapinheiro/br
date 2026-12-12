@@ -2,46 +2,36 @@
  {
   "item": "Tomate",
   "grupo": "Hortifrúti",
-  "var": 19.57
+  "var": 43.36
  },
  {
   "item": "Cebola",
   "grupo": "Hortifrúti",
-  "var": 11.29
- },
- {
-  "item": "Batata-inglesa",
-  "grupo": "Hortifrúti",
-  "var": -2.95
- },
- {
-  "item": "Cenoura",
-  "grupo": "Hortifrúti",
-  "var": -9.72
+  "var": 18.4
  },
  {
   "item": "Arroz",
   "grupo": "Grãos e básicos",
-  "var": 4.81
+  "var": 0.83
  },
  {
   "item": "Café moído",
   "grupo": "Grãos e básicos",
-  "var": -1.03
+  "var": -1.82
  },
  {
   "item": "Carnes",
   "grupo": "Proteínas",
-  "var": 2.27
+  "var": 3.54
  },
  {
   "item": "Alimentação no domicílio",
   "grupo": "Total",
-  "var": 1.31
+  "var": 2.01
  },
  {
   "item": "Alimentação e bebidas",
   "grupo": "Total",
-  "var": 1.04
+  "var": 1.7
  }
 ]
