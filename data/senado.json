@@ -9,11 +9,11 @@
  },
  {
   "id": "pl6155",
-  "materia": "PL 6.155/2026 — tributos do ajuste fiscal (Cide-Digital, CSLL de bancos, LCI/LCA)",
+  "materia": "PL 6.155/2026 (Lei 15.588/2026) — tributos do ajuste fiscal (Cide-Digital, CSLL de bancos, LCI/LCA)",
   "tipo": "PL",
-  "situacao": "Aguarda sanção",
-  "data": "2026-12-11",
-  "resumo": "Aprovado na Câmara em 9/dez (361 a 122) e no Senado em 10/dez (47 a 25), com relatoria de Renan Filho (MDB-AL). O Senado ampliou a redução de até 75% da Cide-Digital para serviços essenciais como entrega de comida e transporte por aplicativo e restringiu a compensação de perdas de crédito dos bancos ao crédito rural, por isso o texto voltou à Câmara, que concluiu a votação na virada de 10 para 11/dez. Cria a Cide-Digital de 5% sobre a receita de grandes plataformas digitais e sobe a CSLL dos bancos de 20% para 25% (ambas a partir de abril de 2027), cobra IR de 5% sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027 e dobra a retenção do Sistema S de 3,5% para 7%. Potencial de arrecadação de cerca de R$ 20 bi em 2027, segundo o relator. Segue para sanção do presidente Lula. Fontes: Agência Senado, CNN Brasil, Congresso em Foco e Reforma Tributária."
+  "situacao": "Sancionada",
+  "data": "2026-12-15",
+  "resumo": "Aprovado na Câmara em 9/dez (361 a 122) e no Senado em 10/dez (47 a 25), com relatoria de Renan Filho (MDB-AL). O Senado ampliou a redução de até 75% da Cide-Digital para serviços essenciais como entrega de comida e transporte por aplicativo e restringiu a compensação de perdas de crédito dos bancos ao crédito rural, por isso o texto voltou à Câmara, que concluiu a votação na virada de 10 para 11/dez. Cria a Cide-Digital de 5% sobre a receita de grandes plataformas digitais e sobe a CSLL dos bancos de 20% para 25% (ambas a partir de abril de 2027), cobra IR de 5% sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027 e dobra a retenção do Sistema S de 3,5% para 7%. Potencial de arrecadação de cerca de R$ 20 bi em 2027, segundo o relator. Sancionado em 15/dez pelo vice-presidente Geraldo Alckmin, no exercício da Presidência, como Lei 15.588, publicada no Diário Oficial em 16/dez; os efeitos entram em vigor de forma escalonada. A fonte consultada não informa se houve vetos. Fontes: Agência Senado, CNN Brasil, Congresso em Foco, Reforma Tributária e Atlas Público (DOU)."
  },
  {
   "id": "ajustefiscal",
@@ -51,9 +51,9 @@
   "id": "ldo",
   "materia": "PLN 2/2026 — LDO 2027",
   "tipo": "Orçamento",
-  "situacao": "Pendente na CMO",
-  "data": "2026-07-31",
-  "resumo": "Diretrizes do Orçamento de 2027: meta de superávit de 0,5% do PIB e salário mínimo de ao menos R$ 1.717. Será analisada junto com a LOA."
+  "situacao": "Aprovada na CMO",
+  "data": "2026-12-09",
+  "resumo": "Diretrizes do Orçamento de 2027: meta de superávit de 0,5% do PIB e salário mínimo de ao menos R$ 1.717. O relatório final (relator: senador Eduardo Gomes) foi aprovado na Comissão Mista de Orçamento em 9/dez. A sessão do Congresso para votá-la, prevista para 15/dez, foi transferida para 17/dez, junto com a LOA e 36 vetos. Fontes: Agência Senado (via Hora MS) e TV Sim."
  },
  {
   "id": "loa",
@@ -61,7 +61,7 @@
   "tipo": "Orçamento",
   "situacao": "Relatório preliminar aprovado na CMO",
   "data": "2026-11-26",
-  "resumo": "Proposta enviada pelo governo até 31/ago. Em 26/nov a Comissão Mista de Orçamento aprovou o relatório preliminar (relator: senador Eduardo Braga), com orçamento estimado em R$ 7,45 tri. Votação final no plenário do Congresso prevista para 17/dez. Fonte: BNC Amazonas."
+  "resumo": "Proposta enviada pelo governo até 31/ago. Em 26/nov a Comissão Mista de Orçamento aprovou o relatório preliminar (relator: senador Eduardo Braga), com orçamento estimado em R$ 7,45 tri. A CMO analisa o relatório final em 16/dez, e a votação no plenário do Congresso está prevista para 17/dez. Fontes: BNC Amazonas, O Tempo e TV Sim."
  },
  {
   "id": "vetos",
