@@ -51,25 +51,25 @@
   "id": "ldo",
   "materia": "PLN 2/2026 — LDO 2027",
   "tipo": "Orçamento",
-  "situacao": "Aprovada na CMO",
-  "data": "2026-12-09",
-  "resumo": "Diretrizes do Orçamento de 2027: meta de superávit de 0,5% do PIB e salário mínimo de ao menos R$ 1.717. O relatório final (relator: senador Eduardo Gomes) foi aprovado na Comissão Mista de Orçamento em 9/dez. A sessão do Congresso para votá-la, prevista para 15/dez, foi transferida para 17/dez, junto com a LOA e 36 vetos. Fontes: Agência Senado (via Hora MS) e TV Sim."
+  "situacao": "Aprovada no Congresso",
+  "data": "2026-12-17",
+  "resumo": "Diretrizes do Orçamento de 2027. O relatório final (relator: senador Eduardo Gomes) foi aprovado na Comissão Mista de Orçamento em 9/dez e no plenário do Congresso, em sessão conjunta, em 17/dez. Meta de superávit primário de R$ 73,2 bi (0,5% do PIB), com tolerância de R$ 36,6 bi. Segue para sanção presidencial. Fontes: Agência Câmara (via Brasil 247 e Tribuna do Sertão) e TV Sim."
  },
  {
   "id": "loa",
   "materia": "LOA 2027 — Orçamento anual",
   "tipo": "Orçamento",
-  "situacao": "Relatório preliminar aprovado na CMO",
-  "data": "2026-11-26",
-  "resumo": "Proposta enviada pelo governo até 31/ago. Em 26/nov a Comissão Mista de Orçamento aprovou o relatório preliminar (relator: senador Eduardo Braga), com orçamento estimado em R$ 7,45 tri. A CMO analisa o relatório final em 16/dez, e a votação no plenário do Congresso está prevista para 17/dez. Fontes: BNC Amazonas, O Tempo e TV Sim."
+  "situacao": "Aprovada no Congresso",
+  "data": "2026-12-17",
+  "resumo": "Orçamento de 2027 (PLN 24/2026, relator: senador Eduardo Braga), aprovado em sessão conjunta do Congresso em 17/dez. Prevê despesas de R$ 7,5 tri, dos quais R$ 2,2 tri são emissões de títulos para refinanciar a dívida, e limite de despesas do governo de R$ 2,56 tri. Usa salário mínimo de R$ 1.741 nas contas (o cálculo atual indica R$ 1.743; o valor final sai por decreto). Emendas parlamentares atendidas: R$ 57,4 bi, mais R$ 11,3 bi em ações controladas pelo Executivo. Segue para sanção presidencial. Fontes: Agência Câmara (via Brasil 247 e Tribuna do Sertão)."
  },
  {
   "id": "vetos",
   "materia": "Vetos presidenciais pendentes",
   "tipo": "Vetos",
-  "situacao": "Trancando a pauta",
-  "data": "2026-08-01",
-  "resumo": "Cerca de 87 vetos aguardando sessão do Congresso, entre eles os da regulamentação da reforma tributária, do marco do setor elétrico e da Lei da Dosimetria (8 de janeiro)."
+  "situacao": "Parte derrubada",
+  "data": "2026-12-17",
+  "resumo": "Na sessão de 17/dez, com 36 vetos na pauta, o Congresso derrubou, por acordo, vetos a reajustes de servidores do Judiciário, do MPU, do Senado e do TCU. Judiciário e MPU terão duas parcelas de 8% (jul/2027 e jul/2028), com impacto estimado de cerca de R$ 2,2 bi em 2027, pago pelo orçamento de cada Poder. A fonte consultada traz números divergentes sobre quantos vetos foram derrubados. Os vetos sobre licenças compensatórias não foram votados. Fonte: TV Sim."
  },
  {
   "id": "minerais",
@@ -102,5 +102,13 @@
   "situacao": "Parado na Câmara",
   "data": "2026-04-07",
   "resumo": "Parecer apresentado na comissão especial; ainda precisa passar pela Câmara antes de chegar ao Senado."
+ },
+ {
+  "id": "desenrola3",
+  "materia": "MPV 1.393/2026 — Desenrola Brasil 3.0",
+  "tipo": "Medida provisória",
+  "situacao": "Aguarda sanção",
+  "data": "2026-12-17",
+  "resumo": "Programa de renegociação de dívidas atrasadas de pessoas físicas: a União pode comprar carteiras de dívidas com valor original abaixo de R$ 10 mil, em atraso há mais de 720 dias, com desconto mínimo de 90%, até o limite de R$ 15 bi em despesas. Aprovada no Senado em 17/dez, em votação simbólica, com emendas; no mesmo dia a Câmara rejeitou as mudanças do Senado e enviou o texto à sanção. Fonte: Atlas Público (com dados do Senado)."
  }
 ]

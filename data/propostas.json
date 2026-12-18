@@ -39,10 +39,10 @@
   "id": "meta2027",
   "titulo": "Superávit de 0,5% do PIB em 2027",
   "area": "Economia",
-  "status": "Em tramitação",
-  "detalhe": "Meta está no projeto da LDO 2027 (PLN 2/2026), aprovado na Comissão Mista de Orçamento em 9/dez; votação no plenário do Congresso prevista para 17/dez.",
+  "status": "Aprovada",
+  "detalhe": "Meta de R$ 73,2 bi (0,5% do PIB) aprovada na LDO 2027 pelo Congresso em 17/dez, junto com o Orçamento; segue para sanção.",
   "depende": "Congresso",
-  "descricao": "Projeto da LDO 2027 propõe economizar 0,5% do PIB (R$ 73,2 bi) antes do pagamento de juros. Precisa ser aprovado pelo Congresso junto com o Orçamento. Cumprir a meta depende de receitas novas ou de corte de gastos."
+  "descricao": "A LDO 2027 fixa a meta de economizar 0,5% do PIB (R$ 73,2 bi) antes do pagamento de juros, com tolerância de R$ 36,6 bi. Foi aprovada pelo Congresso junto com o Orçamento. Cumprir a meta depende de receitas novas ou de corte de gastos."
  },
  {
   "id": "tributaria",
@@ -76,9 +76,9 @@
   "titulo": "Valorização do salário mínimo",
   "area": "Trabalho",
   "status": "Em execução",
-  "detalhe": "Regra atual: inflação + PIB de 2 anos antes, ganho real limitado a 2,5%. LDO 2027 prevê ao menos R$ 1.717.",
+  "detalhe": "Regra atual: inflação + PIB de 2 anos antes, ganho real limitado a 2,5%. Orçamento 2027, aprovado em 17/dez, usa mínimo de R$ 1.741 (cálculo atual indica R$ 1.743; valor final por decreto).",
   "depende": "Governo",
-  "descricao": "Manter a regra de reajuste do mínimo: inflação do ano anterior mais o crescimento do PIB de dois anos antes, com ganho real limitado a 2,5% desde 2025. A LDO 2027 prevê mínimo de ao menos R$ 1.717. O teto foi criado para conter o impacto nas contas da Previdência."
+  "descricao": "Manter a regra de reajuste do mínimo: inflação do ano anterior mais o crescimento do PIB de dois anos antes, com ganho real limitado a 2,5% desde 2025. O Orçamento de 2027 usa mínimo de R$ 1.741; o valor final sai por decreto. O teto foi criado para conter o impacto nas contas da Previdência."
  },
  {
   "id": "pejotizacao",
