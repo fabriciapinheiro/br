@@ -16,16 +16,16 @@
  {
   "id": "excecoes",
   "acao": "Exceções às regras para 2026",
-  "status": "Aprovado no Senado",
-  "detalhe": "O PLP 74/2026 abriu exceções para alguns incentivos (data centers, áreas de livre comércio, resseguradoras, Pronon e Pronas), condicionadas a caber na meta. Críticos veem afrouxamento; o governo fala em segurança jurídica.",
-  "fonte": "Agência Senado, 03/set/2026"
+  "status": "Em vigor",
+  "detalhe": "A Lei Complementar 237/2026 (origem: PLP 74/2026), sancionada em 15/set com um veto, abriu exceções para alguns incentivos (data centers, áreas de livre comércio, resseguradoras, Pronon e Pronas), condicionadas a caber na meta. Críticos veem afrouxamento; o governo fala em segurança jurídica.",
+  "fonte": "Agência Senado, 16/set/2026"
  },
  {
   "id": "meta27",
   "acao": "Meta de superávit de 0,5% do PIB em 2027",
-  "status": "Em tramitação",
-  "detalhe": "Proposta na LDO 2027 (R$ 73,2 bi). Se cumprida, seria o primeiro superávit relevante desde 2022, mas o mercado projeta a dívida subindo mesmo assim.",
-  "fonte": "PLDO 2027"
+  "status": "Aprovado",
+  "detalhe": "Meta de R$ 73,2 bi aprovada pelo Congresso na LDO 2027 em 17/dez; segue para sanção. Se cumprida, seria o primeiro superávit relevante desde 2022, mas o mercado projeta a dívida subindo mesmo assim.",
+  "fonte": "LDO 2027 (Agência Câmara)"
  },
  {
   "id": "tesouro",

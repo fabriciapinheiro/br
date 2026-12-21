@@ -41,11 +41,11 @@
  },
  {
   "id": "plp74",
-  "materia": "PLP 74/2026 — exceções a regras fiscais de 2026",
+  "materia": "PLP 74/2026 (Lei Complementar 237/2026) — exceções a regras fiscais de 2026",
   "tipo": "Projeto de lei",
-  "situacao": "Aguarda sanção",
-  "data": "2026-09-03",
-  "resumo": "Aprovado por unanimidade no Senado. Abre exceções para alguns incentivos tributários e transferências a municípios pequenos endividados, condicionadas à meta fiscal."
+  "situacao": "Sancionada",
+  "data": "2026-09-15",
+  "resumo": "Aprovado por unanimidade no Senado e sancionado em 15/set como Lei Complementar 237/2026. Dispensa de algumas regras fiscais incentivos a data centers, Pronon e Pronas, áreas de livre comércio do Norte e resseguradoras. O governo vetou o trecho que tratava da comprovação de dívidas com a União por municípios de até 65 mil habitantes para receber transferências voluntárias. Fonte: Agência Senado."
  },
  {
   "id": "ldo",
@@ -73,27 +73,27 @@
  },
  {
   "id": "minerais",
-  "materia": "Política Nacional de Minerais Críticos",
+  "materia": "PL 2.780/2024 (Lei 15.506/2026) — Política Nacional de Minerais Críticos",
   "tipo": "Projeto de lei",
-  "situacao": "Aguarda Senado",
-  "data": "2026-08-14",
-  "resumo": "Já aprovado pela Câmara; enviado às comissões do Senado como prioridade."
+  "situacao": "Sancionada",
+  "data": "2026-09-16",
+  "resumo": "Sancionada em 16/set. Cria a política nacional e um conselho ligado à Presidência, um fundo garantidor da atividade mineral com aporte inicial previsto de R$ 2 bi da União e R$ 5 bi para incentivar beneficiamento e transformação no Brasil. Fonte: Agência Câmara."
  },
  {
   "id": "desenrola",
   "materia": "MPV 1.373/2026 — Desenrola Adimplentes e Fies Empreendedor",
   "tipo": "Medida provisória",
-  "situacao": "Em tramitação",
-  "data": "2026-08-17",
-  "resumo": "Medida provisória em vigor, precisa ser votada pelo Congresso para não perder validade."
+  "situacao": "Perdeu a validade",
+  "data": "2026-10-27",
+  "resumo": "Não foi votada a tempo: o Congresso declarou encerrado o prazo de vigência em 27/out e a medida está sem eficácia. A terceira fase do Desenrola foi tratada em outra medida provisória (MPV 1.393/2026). Fonte: Congresso Nacional."
  },
  {
   "id": "mei",
-  "materia": "Teto do MEI para R$ 140 mil",
-  "tipo": "Projeto de lei",
-  "situacao": "Aprovado na Câmara",
-  "data": "2026-10-14",
-  "resumo": "Segue para o Senado."
+  "materia": "PLP 186/2026 (Lei Complementar 238/2026) — teto do MEI para R$ 140 mil",
+  "tipo": "PLP",
+  "situacao": "Sancionada",
+  "data": "2026-10-21",
+  "resumo": "Aprovado na Câmara em 14/out e no Senado em 15/out (78 a 0) e sancionado em 21/out. O teto de faturamento anual do MEI sobe de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028, e o MEI poderá ter até dois empregados. Também perdoa dívidas do MEI com a União constituídas até 13/out/2026, desde que as contribuições dos seis meses seguintes à entrada em vigor sejam pagas em dia. Fontes: Agência Senado e Brasil em Folhas."
  },
  {
   "id": "apps",
