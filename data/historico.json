@@ -409,7 +409,7 @@
  {
   "id": "desemprego",
   "ano": 2026,
-  "valor": 5.1,
+  "valor": 5.0,
   "tipo": "parcial"
  },
  {
@@ -715,7 +715,7 @@
  {
   "id": "ibov",
   "ano": 2026,
-  "valor": 166997,
+  "valor": 168225,
   "tipo": "parcial"
  },
  {
@@ -1733,7 +1733,7 @@
  {
   "id": "focos_am",
   "ano": 2026,
-  "valor": 79270,
+  "valor": 79287,
   "tipo": "parcial"
  },
  {
