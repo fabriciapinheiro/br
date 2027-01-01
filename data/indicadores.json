@@ -326,18 +326,18 @@
   "id": "sm",
   "grupo": "compra",
   "indicador": "Salário mínimo",
-  "valor": 1621,
+  "valor": 1743,
   "unidade": "R$",
   "fmt": "brl0",
-  "referencia": "Desde jan/2026 · alta de 6,79%",
-  "fonte": "Governo Federal (decreto anual)",
+  "referencia": "Desde 1º/jan/2027 · alta de 7,53%",
+  "fonte": "Governo Federal (decreto de 23–24/dez/2026, via CNN Brasil e Exame)",
   "tom": "Favorável",
   "grafico": "barra",
   "o_que_e": "Menor salário que pode ser pago a um trabalhador formal no país. Também é o piso de aposentadorias, BPC e seguro-desemprego.",
   "como_ler": "O que importa é o ganho real, ou seja, quanto ele sobe acima da inflação. A regra atual dá inflação mais o crescimento do PIB de dois anos antes, com ganho real limitado a 2,5%.",
-  "leitura": "Passou de R$ 1.518 para R$ 1.621 em 2026. Para 2027, o Orçamento aprovado em 17/dez usa R$ 1.741; o valor final sai por decreto.",
+  "leitura": "Passou de R$ 1.518 em 2025 para R$ 1.621 em 2026 e, desde 1º/jan/2027, vale R$ 1.743 (alta de R$ 122, ou 7,53%), R$ 2 acima do previsto no Orçamento. O reajuste soma o INPC de 12 meses até novembro (4,89%) ao crescimento do PIB de 2025 (2,5%), o máximo de ganho real permitido pela regra. O valor diário é R$ 58,10 e o horário, R$ 8,30.",
   "impacto": "Cerca de 1 em cada 3 brasileiros tem a renda ligada ao mínimo, contando aposentados e beneficiários. Cada aumento também pesa nas contas da Previdência.",
-  "nota_hist": "Valor nominal em vigor em cada ano, em R$"
+  "nota_hist": "Valor nominal em vigor em cada ano, em R$ · 2027: decreto de dez/2026"
  },
  {
   "id": "sm_real",

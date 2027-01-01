@@ -76,9 +76,9 @@
   "titulo": "Valorização do salário mínimo",
   "area": "Trabalho",
   "status": "Em execução",
-  "detalhe": "Regra atual: inflação + PIB de 2 anos antes, ganho real limitado a 2,5%. Orçamento 2027, aprovado em 17/dez, usa mínimo de R$ 1.741 (cálculo atual indica R$ 1.743; valor final por decreto).",
+  "detalhe": "Regra atual: inflação + PIB de 2 anos antes, ganho real limitado a 2,5%. Decreto de dez/2026 fixou o mínimo de 2027 em R$ 1.743 (INPC de 4,89% + 2,5% de ganho real), em vigor desde 1º/jan.",
   "depende": "Governo",
-  "descricao": "Manter a regra de reajuste do mínimo: inflação do ano anterior mais o crescimento do PIB de dois anos antes, com ganho real limitado a 2,5% desde 2025. O Orçamento de 2027 usa mínimo de R$ 1.741; o valor final sai por decreto. O teto foi criado para conter o impacto nas contas da Previdência."
+  "descricao": "Manter a regra de reajuste do mínimo: inflação do ano anterior mais o crescimento do PIB de dois anos antes, com ganho real limitado a 2,5% desde 2025. Para 2027, o decreto fixou R$ 1.743, R$ 2 acima do valor usado no Orçamento. O teto foi criado para conter o impacto nas contas da Previdência."
  },
  {
   "id": "pejotizacao",

@@ -1143,6 +1143,12 @@
   "tipo": "anual"
  },
  {
+  "id": "sm",
+  "ano": 2027,
+  "valor": 1743,
+  "tipo": "anual"
+ },
+ {
   "id": "sm_real",
   "ano": 2010,
   "valor": 1251,

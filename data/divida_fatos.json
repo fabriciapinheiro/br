@@ -2,8 +2,8 @@
  {
   "id": "dpf",
   "fato": "Dívida Pública Federal (só União)",
-  "valor": "R$ 9,50 tri",
-  "ref": "Out/2026 · Tesouro Nacional"
+  "valor": "R$ 9,67 tri",
+  "ref": "Nov/2026 · Tesouro Nacional"
  },
  {
   "id": "valor",
@@ -14,14 +14,14 @@
  {
   "id": "custo",
   "fato": "Custo médio da dívida em 12 meses",
-  "valor": "12,72% a.a.",
-  "ref": "Out/2026 · Tesouro Nacional"
+  "valor": "12,87% a.a.",
+  "ref": "Nov/2026 · Tesouro Nacional"
  },
  {
   "id": "prazo",
   "fato": "Prazo médio até vencer",
-  "valor": "4,0 anos",
-  "ref": "Out/2026 · Tesouro Nacional"
+  "valor": "3,98 anos",
+  "ref": "Nov/2026 · Tesouro Nacional"
  },
  {
   "id": "vence",
@@ -32,8 +32,8 @@
  {
   "id": "colchao",
   "fato": "Colchão de caixa para pagar vencimentos",
-  "valor": "R$ 1,25 tri (8,1 meses)",
-  "ref": "Out/2026 · Tesouro Nacional"
+  "valor": "R$ 1,18 tri (5,8 meses)",
+  "ref": "Nov/2026 · Tesouro Nacional"
  },
  {
   "id": "pico",
